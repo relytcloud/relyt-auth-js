@@ -1,6 +1,6 @@
 {
   "name": "@relyt/auth",
-  "version": "0.1.0",
+  "version": "0.1.1-rc.0",
   "description": "Relyt managed-auth SDK: client token cache and server-side JWT verification (EdDSA, remote JWKS), plus a Next.js middleware entry.",
   "keywords": [
     "relyt",

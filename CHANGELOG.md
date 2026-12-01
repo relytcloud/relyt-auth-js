@@ -4,6 +4,11 @@ All notable changes to this package are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1-rc.0] - 2026-12-01
+
+Pre-release published under the `next` dist-tag to validate the npm trusted-publishing setup of the release
+workflow. No code changes since 0.1.0; `latest` stays on 0.1.0.
+
 ## [0.1.0] - 2026-10-29
 
 Initial release.
@@ -20,4 +25,5 @@ Initial release.
   `exchangeHandoffCode` (PKCE S256, single-use handoff codes).
 - `RelytAuthError` with stable error codes.
 
+[0.1.1-rc.0]: https://github.com/relytcloud/relyt-auth-js/releases/tag/v0.1.1-rc.0
 [0.1.0]: https://github.com/relytcloud/relyt-auth-js/releases/tag/v0.1.0
